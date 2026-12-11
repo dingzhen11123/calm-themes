@@ -1,0 +1,12 @@
+{
+  "name": "calm-themes",
+  "version": "1.0.0",
+  "description": "Claude Code 桌面版的像素小克主题包：护眼、吉祥物、环球旅行共 18 套会动的背景，白天黑夜两版；输入框上方还有小玩偶状态栏，显示模型、花费、上下文和订阅额度",
+  "author": {
+    "name": "dingzhen11123",
+    "url": "https://github.com/dingzhen11123"
+  },
+  "homepage": "https://github.com/dingzhen11123/calm-themes",
+  "repository": "https://github.com/dingzhen11123/calm-themes",
+  "types": "./types/index.d.ts"
+}
