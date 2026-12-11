@@ -8,5 +8,6 @@
   },
   "homepage": "https://github.com/dingzhen11123/calm-themes",
   "repository": "https://github.com/dingzhen11123/calm-themes",
+  "license": "MIT",
   "types": "./types/index.d.ts"
 }

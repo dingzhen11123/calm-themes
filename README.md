@@ -160,3 +160,7 @@ claude plugin uninstall calm-themes@calm-themes
 - 这是个人做的非官方插件，和 Anthropic 没有关系。画面里的橙色小家伙是照着 Claude 的吉祥物自己重画的，不是官方素材。
 - `hooks/make-colors.js` 是 Claude Code 自带的插件制作工具生成的配色代码，原样使用。
 - 想改主题、加新场景：看 [开发说明](docs/development.md)。
+
+## 许可证
+
+[MIT](LICENSE)：可以随便用、改、转发，保留版权声明就行。`hooks/make-colors.js` 和 `hooks/make-colors.d.ts` 来自 Claude Code 自带的工具，不是作者写的，不在这份许可范围内。
